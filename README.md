@@ -1,3 +1,6 @@
+> [!NOTE]
+> Yukari Version 3 is in development and is planned for release soon. The [Version 3 repository](https://github.com/tohru-murakami/Yukari_Code_3) will be accessible to everyone after release.
+
 ![Banner](Images/ChatGPT%20Image%202025%E5%B9%B44%E6%9C%8810%E6%97%A5%2012_46_57.png?raw=true)
 
 # Yukari Code 2
