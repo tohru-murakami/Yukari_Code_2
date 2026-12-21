@@ -1,5 +1,12 @@
-> [!NOTE]
-> Yukari Version 3を開発中です。近日公開を予定しています。[Version 3のリポジトリ](https://github.com/tohru-murakami/Yukari_Code_3)は公開後にご覧いただけます。
+> [!IMPORTANT]
+> **Yukari 3とYukari Data Toolsを公開しました！**
+>
+> - **[Yukari 3](https://github.com/tohru-murakami/Yukari_Code_3)** — 学生同士の相性を計算し、班編成を最適化するアプリです。
+> - **[Yukari Data Tools](https://github.com/tohru-murakami/Yukari_Data_Tools)** — アンケートの準備、回答のYukari 3用データへの変換、班編成結果から学籍番号・氏名付きの班名簿を作成する作業を支援します。
+>
+> どちらもダウンロードしたHTMLファイルをローカルのブラウザで開くだけで使えます。**インストールは不要で、アプリからデータが外部に送信されることもありません。** オフラインで動作します。Googleフォームなどのオンラインアンケートサービスは別途利用します。
+>
+> 新規に利用される方には新版をお勧めします。このリポジトリは旧版のYukari Code 2です。
 
 ![Banner](Images/ChatGPT%20Image%202025%E5%B9%B44%E6%9C%8810%E6%97%A5%2012_46_57.png?raw=true)
 

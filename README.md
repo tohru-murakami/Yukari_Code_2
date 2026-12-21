@@ -1,5 +1,12 @@
-> [!NOTE]
-> Yukari Version 3 is released on 20261216. The [Version 3 repository](https://github.com/tohru-murakami/Yukari_Code_3) is now accessible to everyone.
+> [!IMPORTANT]
+> **Yukari 3 and Yukari Data Tools are now publicly available!**
+>
+> - **[Yukari 3](https://github.com/tohru-murakami/Yukari_Code_3)** — Calculates peer compatibility and optimizes team assignments.
+> - **[Yukari Data Tools](https://github.com/tohru-murakami/Yukari_Data_Tools)** — Helps you prepare questionnaires, convert responses for Yukari 3, and restore students’ names and institutional IDs to the team assignments.
+>
+> Both applications run locally in your web browser. Simply download and open the HTML files — **no installation is required, and neither application transmits your data externally.** They work offline; online survey services such as Google Forms are used separately.
+>
+> We recommend the new applications for new users. This repository contains the earlier Yukari Code 2.
 
 ![Banner](Images/ChatGPT%20Image%202025%E5%B9%B44%E6%9C%8810%E6%97%A5%2012_46_57.png?raw=true)
 
